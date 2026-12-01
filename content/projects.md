@@ -150,14 +150,14 @@
             font-size: 0.95em;
             line-height: 1.5;
         ">
-            Keywords: Reinforcement Learning, MDP, Bellman Equation, Monte Carlo, TD Learning, DQN, PPO, MathJax, SVG, JavaScript
+            Keywords: Reinforcement Learning, TD Learning, DQN & Variants, TD3, PPO, SAC, Bellman Operators, MathJax, SVG, JavaScript
         </div>
         <div style="
             color: #475569;
             line-height: 1.5;
             font-size: 0.88em;
         ">
-            Designed and developed a bilingual, interactive reinforcement learning platform based on an approximately 150-page handwritten notebook. Organized the material into 23 learning entries and built six browser-based labs for exploring Bellman planning, Monte Carlo vs. TD, SARSA vs. Q-Learning, DQN vs. Double DQN, GAE, and PPO-Clip. Mathematical mechanisms are made observable through dynamic calculations, MathJax equations, and SVG diagrams.
+            Based on 173 pages of handwritten reinforcement learning notes, developed an interactive knowledge system and algorithm-visualization platform. It covers TD Learning, DQN and its extensions, TD3, PPO, and SAC, preserving key mathematical derivations, algorithmic mechanisms, and conceptual connections. Six browser-based labs support interactive exploration: GridWorld planning with Value Iteration, Policy Iteration, and Truncated Policy Iteration; MC vs. TD; SARSA vs. Q-Learning; DQN vs. Double DQN; GAE; and PPO-Clip. Users can adjust parameters, inspect step-by-step calculations, and dynamically visualize Bellman operators and value-vector transformations.
         </div>
     </div>
 </div>
