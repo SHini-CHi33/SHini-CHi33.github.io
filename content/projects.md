@@ -157,7 +157,7 @@
             line-height: 1.5;
             font-size: 0.88em;
         ">
-            Based on 173 pages of handwritten reinforcement learning notes, developed an interactive knowledge system and algorithm-visualization platform. It covers TD Learning, DQN and its extensions, TD3, PPO, and SAC, preserving key mathematical derivations, algorithmic mechanisms, and conceptual connections. Six browser-based labs support interactive exploration: GridWorld planning with Value Iteration, Policy Iteration, and Truncated Policy Iteration; MC vs. TD; SARSA vs. Q-Learning; DQN vs. Double DQN; GAE; and PPO-Clip. Users can adjust parameters, inspect step-by-step calculations, and dynamically visualize Bellman operators and value-vector transformations.
+            Turned 173 pages of handwritten RL notes into an interactive learning platform covering TD Learning, DQN, TD3, PPO, and SAC. Six browser-based labs explore GridWorld planning, MC vs. TD, SARSA vs. Q-Learning, DQN variants, GAE, and PPO-Clip through adjustable parameters and step-by-step updates.
         </div>
     </div>
 </div>
