@@ -27,4 +27,8 @@ type = "list"
 title = "动态"
 source = "news.toml"
 
-
+[[sections]]
+id = "projects"
+type = "markdown"
+title = "项目经历"
+source = "projects.md"
