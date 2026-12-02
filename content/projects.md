@@ -95,35 +95,31 @@
     width: 100%;
     box-sizing: border-box;
 ">
-    <!-- Visual cover -->
+    <!-- RL Insight Lab video preview -->
     <div style="
         width: 100%;
         min-width: 0;
         aspect-ratio: 16 / 9;
         border-radius: 8px;
         overflow: hidden;
-        background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 52%, #164e63 100%);
+        background: #0f172a;
         box-shadow: 0 4px 10px rgba(15,23,42,0.18);
-        padding: 16px;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        color: #f8fafc;
-        font-family: Arial, sans-serif;
     ">
-        <div>
-            <div style="font-size: 0.68rem; letter-spacing: 2px; color: #bfdbfe; font-weight: 700;">RL INSIGHT LAB</div>
-            <div style="font-size: 1.32rem; font-weight: 700; line-height: 1.18; margin-top: 8px;">Understand the mechanism,<br>not just the formula.</div>
-            <div style="font-size: 0.72rem; color: #cbd5e1; margin-top: 7px;">Interactive Reinforcement Learning</div>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; font-size: 0.62rem; text-align: center;">
-            <div style="padding: 6px 3px; border: 1px solid rgba(191,219,254,0.35); border-radius: 4px; background: rgba(255,255,255,0.08);">Bellman</div>
-            <div style="padding: 6px 3px; border: 1px solid rgba(191,219,254,0.35); border-radius: 4px; background: rgba(255,255,255,0.08);">TD</div>
-            <div style="padding: 6px 3px; border: 1px solid rgba(191,219,254,0.35); border-radius: 4px; background: rgba(255,255,255,0.08);">DQN</div>
-            <div style="padding: 6px 3px; border: 1px solid rgba(191,219,254,0.35); border-radius: 4px; background: rgba(255,255,255,0.08);">GAE</div>
-            <div style="padding: 6px 3px; border: 1px solid rgba(191,219,254,0.35); border-radius: 4px; background: rgba(255,255,255,0.08);">PPO</div>
-            <div style="padding: 6px 3px; border: 1px solid rgba(191,219,254,0.35); border-radius: 4px; background: rgba(255,255,255,0.08);">Labs</div>
-        </div>
+        <video
+            src="/RL_Insight_Lab_v3_2x_web.mp4"
+            autoplay
+            loop
+            muted
+            playsinline
+            preload="metadata"
+            style="
+                display: block;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                pointer-events: none;
+            "
+        ></video>
     </div>
     <!-- Project description -->
     <div style="
@@ -140,6 +136,7 @@
             line-height: 1.4;
         ">
             RL Insight Lab — Interactive Reinforcement Learning Platform
+            <a href="/RL_Insight_Lab_v3_2x_web.mp4" target="_blank" rel="noopener noreferrer" style="color: #3b82f6; font-size: 0.85em; text-decoration: none; margin-left: 5px; white-space: nowrap;">[Demo]</a>
             <a href="https://shini-chi33.github.io/rl-insight-lab/" target="_blank" rel="noopener noreferrer" style="color: #3b82f6; font-size: 0.85em; text-decoration: none; margin-left: 5px; white-space: nowrap;">[Platform]</a>
             <a href="https://github.com/SHini-CHi33/rl-insight-lab" target="_blank" rel="noopener noreferrer" style="color: #3b82f6; font-size: 0.85em; text-decoration: none; margin-left: 5px; white-space: nowrap;">[GitHub]</a>
         </h3>
