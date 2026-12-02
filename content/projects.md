@@ -136,7 +136,7 @@
             line-height: 1.4;
         ">
             RL Insight Lab — Interactive Reinforcement Learning Platform
-            <a href="/RL_Insight_Lab_v3_2x_web.mp4" target="_blank" rel="noopener noreferrer" style="color: #3b82f6; font-size: 0.85em; text-decoration: none; margin-left: 5px; white-space: nowrap;">[Demo]</a>
+            
             <a href="https://shini-chi33.github.io/rl-insight-lab/" target="_blank" rel="noopener noreferrer" style="color: #3b82f6; font-size: 0.85em; text-decoration: none; margin-left: 5px; white-space: nowrap;">[Platform]</a>
             <a href="https://github.com/SHini-CHi33/rl-insight-lab" target="_blank" rel="noopener noreferrer" style="color: #3b82f6; font-size: 0.85em; text-decoration: none; margin-left: 5px; white-space: nowrap;">[GitHub]</a>
         </h3>
