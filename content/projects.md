@@ -89,7 +89,7 @@
     <video src="/RL_Insight_Lab_v3_2x_web.mp4" autoplay loop muted playsinline preload="metadata" style="display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;"></video>
   </div>
   <div style="width:100%;min-width:0;overflow-wrap:break-word;align-self:center;">
-    <h3>RL Insight Lab — Interactive Reinforcement Learning Platform <a href="https://shini-chi33.github.io/rl-insight-lab/" target="_blank" rel="noopener noreferrer">[Platform]</a> <a href="https://github.com/SHini-CHi33/rl-insight-lab" target="_blank" rel="noopener noreferrer">[GitHub]</a></h3>
+    <h3>RL Insight Lab — Interactive Reinforcement Learning Platform <a href="https://shini-chi33.github.io/RL-insight-lab/" target="_blank" rel="noopener noreferrer">[Platform]</a> <a href="https://github.com/SHini-CHi33/rl-insight-lab" target="_blank" rel="noopener noreferrer">[GitHub]</a></h3>
     <div style="font-style:italic;color:#64748b;margin-bottom:15px;font-size:0.95em;line-height:1.5;">Keywords: Reinforcement Learning, TD Learning, DQN &amp; Variants, TD3, PPO, SAC, Bellman Operators, MathJax, SVG, JavaScript</div>
     <div style="color:#475569;line-height:1.5;font-size:0.88em;">Turned 173 pages of handwritten RL notes into an interactive learning platform covering TD Learning, DQN, TD3, PPO, and SAC. Six browser-based labs explore GridWorld planning, MC vs. TD, SARSA vs. Q-Learning, DQN variants, GAE, and PPO-Clip through adjustable parameters and step-by-step updates.</div>
   </div>
