@@ -97,16 +97,20 @@
 
 <!-- π0.5 LIBERO project -->
 <div style="display:grid;grid-template-columns:36% minmax(0,1fr);column-gap:1.25rem;align-items:center;margin-bottom:40px;padding-bottom:30px;border-bottom:1px solid #eaeaea;width:100%;box-sizing:border-box;">
-  <div style="width:100%;min-width:0;aspect-ratio:16 / 9;border-radius:8px;overflow:hidden;background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 55%,#0f766e 100%);box-shadow:0 4px 10px rgba(15,23,42,0.18);display:flex;align-items:center;justify-content:center;text-align:center;color:#e2e8f0;padding:12px;box-sizing:border-box;">
-    <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
-      <div style="font-size:1.35em;font-weight:700;letter-spacing:0.04em;">π0.5 × LIBERO</div>
-      <div style="font-size:0.72em;letter-spacing:0.12em;opacity:0.85;">CLOSED-LOOP MANIPULATION</div>
-      <div style="font-size:0.68em;letter-spacing:0.08em;color:#bfdbfe;border:1px solid rgba(191,219,254,0.5);border-radius:999px;padding:4px 10px;">VIDEO COMING SOON</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%;min-width:0;aspect-ratio:16 / 9;border-radius:8px;overflow:hidden;background:#0f172a;box-shadow:0 4px 10px rgba(15,23,42,0.18);">
+    <div style="position:relative;min-width:0;display:flex;flex-direction:column;justify-content:center;background:#000;">
+      <video src="https://raw.githubusercontent.com/SHini-CHi33/pi05-libero-closed-loop/main/media/videos/libero90_task07_open_top_drawer_success_scene.mp4" controls style="display:block;width:100%;height:calc(100% - 21px);object-fit:contain;background:#000;"></video>
+      <div style="height:21px;display:flex;align-items:center;justify-content:center;background:#14532d;color:#dcfce7;font-size:10px;font-weight:700;letter-spacing:0.08em;">SUCCESS</div>
+    </div>
+    <div style="position:relative;min-width:0;display:flex;flex-direction:column;justify-content:center;background:#000;">
+      <video src="https://raw.githubusercontent.com/SHini-CHi33/pi05-libero-closed-loop/main/media/videos/libero90_task07_open_top_drawer_timeout_scene.mp4" controls style="display:block;width:100%;height:calc(100% - 21px);object-fit:contain;background:#000;"></video>
+      <div style="height:21px;display:flex;align-items:center;justify-content:center;background:#78350f;color:#fef3c7;font-size:10px;font-weight:700;letter-spacing:0.08em;">TIMEOUT</div>
     </div>
   </div>
   <div style="width:100%;min-width:0;overflow-wrap:break-word;align-self:center;">
-    <h3>π0.5 LoRA Fine-tuning &amp; Closed-loop Evaluation on LIBERO <a href="https://github.com/SHini-CHi33/pi05-libero-closed-loop" target="_blank" rel="noopener noreferrer">[GitHub]</a></h3>
-    <div style="font-style:italic;color:#64748b;margin-bottom:15px;font-size:0.95em;line-height:1.5;">Keywords: VLA, π0.5, LoRA-enabled Fine-tuning, Flow Matching, LIBERO, MuJoCo, Robosuite, Closed-loop Evaluation</div>
-    <div style="color:#475569;line-height:1.5;font-size:0.88em;">Fine-tuned a pretrained π0.5 vision-language-action policy on LIBERO demonstrations for 30K steps using a LoRA-enabled configuration. Built a closed-loop evaluation pipeline to compare pretrained and fine-tuned policies in simulated manipulation tasks, with episode-level logging, task-wise summaries, and selected trajectory videos. Quantitative evaluation is in progress.</div>
+    <h3>π0.5 LoRA Fine-tuning &amp; Closed-loop Evaluation on LIBERO <a href="https://github.com/SHini-CHi33/pi05-libero-closed-loop" target="_blank" rel="noopener noreferrer">[GitHub]</a> <a href="https://github.com/SHini-CHi33/pi05-libero-closed-loop#results-at-a-glance" target="_blank" rel="noopener noreferrer">[Results]</a></h3>
+    <div style="font-style:italic;color:#64748b;margin-bottom:12px;font-size:0.95em;line-height:1.5;">Keywords: VLA, π0.5, LoRA-enabled Fine-tuning, Flow Matching, LIBERO, MuJoCo, Robosuite, Closed-loop Evaluation</div>
+    <div style="color:#475569;line-height:1.5;font-size:0.88em;">Fine-tuned a pretrained π0.5 vision-language-action policy on LIBERO demonstrations for 10K steps (batch size 16) using an OpenPI LoRA-enabled configuration. Built a closed-loop policy-server/client evaluation pipeline and completed all five LIBERO suites: 130 tasks, 650 episodes, and 234 successes (36.0%). Documented training loss, episode-level logs, task-wise results, and representative success/timeout rollouts. No matched Base evaluation is available for this checkpoint.</div>
+    <div style="margin-top:9px;font-size:0.82em;color:#64748b;">Additional Wrist views: <a href="https://raw.githubusercontent.com/SHini-CHi33/pi05-libero-closed-loop/main/media/videos/libero90_task07_open_top_drawer_success_wrist.mp4" target="_blank" rel="noopener noreferrer">Success</a> · <a href="https://raw.githubusercontent.com/SHini-CHi33/pi05-libero-closed-loop/main/media/videos/libero90_task07_open_top_drawer_timeout_wrist.mp4" target="_blank" rel="noopener noreferrer">Timeout</a></div>
   </div>
 </div>
