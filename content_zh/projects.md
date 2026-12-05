@@ -15,7 +15,7 @@
     <div style="font-style:italic;color:#64748b;margin-bottom:10px;font-size:0.95em;line-height:1.5;">关键词：VLA、π0.5、LoRA-enabled Fine-tuning、Flow Matching、LIBERO、MuJoCo、Robosuite、闭环评估</div>
     <div style="color:#475569;line-height:1.5;font-size:0.88em;">基于 LIBERO 演示数据对预训练 π0.5 进行 10K steps 微调（Batch Size 16），采用 OpenPI LoRA-enabled 配置。搭建 Policy Server / LIBERO Client 闭环仿真评测流程，并整理训练 Loss、episode 记录、任务级统计及代表性成功/超时视频。</div>
     <div style="margin-top:10px;padding:9px 11px;border-left:3px solid #64748b;background:#f8fafc;color:#334155;font-size:0.84em;line-height:1.7;">
-      **成功率 · 每个任务 5 次尝试**<br/>
+      <strong>成功率 · 每个任务 5 次尝试</strong><br/>
       Spatial <strong>50.0%</strong> &nbsp;·&nbsp; Object <strong>84.0%</strong> &nbsp;·&nbsp; Goal <strong>72.0%</strong> &nbsp;·&nbsp; LIBERO-10 <strong>40.0%</strong>
     </div>
     <div style="margin-top:8px;font-size:0.8em;color:#64748b;">当前 checkpoint 尚无同条件 Base 策略对照。</div>
