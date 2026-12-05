@@ -22,6 +22,30 @@
   </div>
 </div>
 
+<!-- Unitree G1 行走与 Sim2Sim 项目 -->
+<div style="display:grid;grid-template-columns:36% minmax(0,1fr);column-gap:1.25rem;align-items:center;margin-bottom:40px;padding-bottom:30px;border-bottom:1px solid #eaeaea;width:100%;box-sizing:border-box;">
+  <div style="width:100%;min-width:0;aspect-ratio:16 / 9;border-radius:8px;overflow:hidden;background:#f1f5f9;box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    <video src="/Unitree_Project_web.mp4" autoplay loop muted playsinline preload="metadata" style="display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;"></video>
+  </div>
+  <div style="width:100%;min-width:0;overflow-wrap:break-word;align-self:center;">
+    <h3>Unitree G1 人形机器人强化学习训练与 Sim2Sim 闭环验证 <a href="https://github.com/SHini-CHi33/unitree-rl-gym-g1-experiments" target="_blank" rel="noopener noreferrer">[GitHub]</a> <a href="/Unitree_Project_web.mp4" target="_blank" rel="noopener noreferrer">[Demo]</a></h3>
+    <div style="font-style:italic;color:#64748b;margin-bottom:15px;font-size:0.95em;line-height:1.5;">关键词：PPO、LSTM、人形机器人行走、Reward Ablation、MuJoCo、Sim2Sim、速度跟踪</div>
+    <div style="color:#475569;line-height:1.5;font-size:0.88em;">基于 Unitree G1 行走控制流程开展代码修改与实验记录，包含 PPO action-rate reward 单因素消融设计，以及 MuJoCo Sim2Sim 速度指令跟踪实验。仓库提供实测速度日志、可复现绘图脚本、实验配置和实现说明；当前跟踪指标来自单次仿真运行。</div>
+  </div>
+</div>
+
+<!-- RL Insight Lab 项目 -->
+<div style="display:grid;grid-template-columns:36% minmax(0,1fr);column-gap:1.25rem;align-items:center;margin-bottom:40px;padding-bottom:30px;border-bottom:1px solid #eaeaea;width:100%;box-sizing:border-box;">
+  <div style="width:100%;min-width:0;aspect-ratio:16 / 9;border-radius:8px;overflow:hidden;background:#0f172a;box-shadow:0 4px 10px rgba(15,23,42,0.18);">
+    <video src="/RL_Insight_Lab_v3_2x_web.mp4" autoplay loop muted playsinline preload="metadata" style="display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;"></video>
+  </div>
+  <div style="width:100%;min-width:0;overflow-wrap:break-word;align-self:center;">
+    <h3>RL Insight Lab — 交互式强化学习学习平台 <a href="https://shini-chi33.github.io/RL-insight-lab/" target="_blank" rel="noopener noreferrer">[平台]</a> <a href="https://github.com/SHini-CHi33/rl-insight-lab" target="_blank" rel="noopener noreferrer">[GitHub]</a></h3>
+    <div style="font-style:italic;color:#64748b;margin-bottom:15px;font-size:0.95em;line-height:1.5;">关键词：强化学习、TD Learning、DQN、TD3、PPO、SAC、Bellman 算子、MathJax、SVG、JavaScript</div>
+    <div style="color:#475569;line-height:1.5;font-size:0.88em;">将 173 页手写强化学习笔记整理为交互式学习平台，覆盖 TD Learning、DQN、TD3、PPO 与 SAC。平台包含六个浏览器交互实验，可通过参数调整和逐步更新过程理解 GridWorld、MC/TD、SARSA/Q-Learning、DQN 变体、GAE 与 PPO-Clip。</div>
+  </div>
+</div>
+
 <!-- Unitree RL-Gym G1 源码精读笔记 -->
 <div style="display:grid;grid-template-columns:36% minmax(0,1fr);column-gap:1.25rem;align-items:center;margin-bottom:40px;padding-bottom:30px;border-bottom:1px solid #eaeaea;width:100%;box-sizing:border-box;">
   <div style="width:100%;min-width:0;aspect-ratio:16 / 9;border-radius:8px;overflow:hidden;background:#faf8f8;box-shadow:0 4px 10px rgba(15,23,42,0.18);">
