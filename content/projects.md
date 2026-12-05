@@ -15,7 +15,7 @@
     <div style="font-style:italic;color:#64748b;margin-bottom:10px;font-size:0.95em;line-height:1.5;">Keywords: VLA, π0.5, LoRA-enabled Fine-tuning, Flow Matching, LIBERO, MuJoCo, Robosuite, Closed-loop Evaluation</div>
     <div style="color:#475569;line-height:1.5;font-size:0.88em;">Fine-tuned a pretrained π0.5 vision-language-action policy on LIBERO demonstrations for 10K steps (batch size 16) using an OpenPI LoRA-enabled configuration. Built a closed-loop policy-server/client evaluation pipeline and recorded episode-level outcomes, task-wise summaries, training loss, and rollout videos.</div>
     <div style="margin-top:10px;padding:9px 11px;border-left:3px solid #64748b;background:#f8fafc;color:#334155;font-size:0.84em;line-height:1.7;">
-      **Success rate · 5 trials per task**<br/>
+      <strong>Success rate · 5 trials per task</strong><br/>
       Spatial <strong>50.0%</strong> &nbsp;·&nbsp; Object <strong>84.0%</strong> &nbsp;·&nbsp; Goal <strong>72.0%</strong> &nbsp;·&nbsp; LIBERO-10 <strong>40.0%</strong>
     </div>
     <div style="margin-top:8px;font-size:0.8em;color:#64748b;">No matched Base-policy comparison is claimed for this checkpoint.</div>
